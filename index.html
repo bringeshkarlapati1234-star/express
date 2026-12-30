@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Rajini Alankrutha Beauty Studio — luxury hair, makeup and bridal beauty in Kurmawada, Jangaon District, Telangana.">
+<title>Rajini Alankrutha | Luxury Beauty Studio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+:root{--black:#120e0a;--brown:#21170f;--gold:#c8a46a;--gold-light:#e6c994;--cream:#f8f0e4;--white:#fffaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',Arial,sans-serif;background:var(--black);color:var(--white)}
+a{color:inherit;text-decoration:none}
+.header{height:88px;padding:0 5.2%;display:flex;align-items:center;justify-content:space-between;background:rgba(16,12,8,.96);border-bottom:1px solid #c8a46a55;position:sticky;top:0;z-index:20}
+.brand{display:flex;align-items:center;gap:13px;min-width:260px}
+.brand-symbol{font-family:'Playfair Display',serif;font-size:37px;line-height:1;color:var(--gold);border-right:1px solid #8d7046;padding-right:13px}
+.brand-name{font-family:'Playfair Display',serif;font-size:17px;letter-spacing:2px}
+.brand-sub{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:3px;color:#cbb58e;margin-top:5px}
+.nav{display:flex;align-items:center;gap:clamp(18px,3vw,48px);font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+.nav a{color:#e9dfd0;transition:.25s}
+.nav a:hover{color:var(--gold-light)}
+.nav .book-link{border:1px solid #9d8055;padding:14px 25px}
+.nav-right{font-size:11px;letter-spacing:1px;color:#c8b99f;white-space:nowrap}
+.menu-btn{display:none;background:none;border:1px solid #8d7046;color:var(--gold);font-size:23px;padding:5px 12px}
+.hero{min-height:calc(100vh - 88px);position:relative;display:flex;align-items:center;overflow:hidden;background:#1a120b}
+.hero-bg{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(15,11,7,.97) 0%,rgba(20,14,9,.91) 34%,rgba(20,14,9,.40) 58%,rgba(20,14,9,.08) 100%),url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=2000&q=85');background-size:cover;background-position:center 38%;transform:scale(1.01)}
+.hero-content{position:relative;z-index:1;width:min(650px,55%);padding:80px 0 90px 5.2%}
+.eyebrow{font-size:10px;letter-spacing:5px;color:var(--gold-light);margin-bottom:26px;text-transform:uppercase}
+.hero h1{font:clamp(48px,7vw,100px)/.99 'Playfair Display',Georgia,serif;font-weight:400;letter-spacing:-2px;color:#fffaf2}
+.hero h1 span{color:var(--gold)}
+.rule{width:300px;max-width:75%;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:28px 0}
+.hero-copy{font-size:16px;line-height:1.9;color:#d6cabe;max-width:440px;margin-bottom:34px}
+.actions{display:flex;gap:18px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:17px;padding:17px 27px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;transition:.25s;cursor:pointer}
+.btn-gold{background:var(--gold);color:#20150d;border:1px solid var(--gold)}
+.btn-gold:hover{background:#e2c38c}
+.btn-outline{border:1px solid #9e855e;color:#f5e9d6;background:#17110b88}
+.btn-outline:hover{background:#c8a46a;color:#17110b}
+.hero-note{margin-top:34px;color:#c2b29b;font-size:11px;letter-spacing:1.5px}
+.whatsapp{position:fixed;right:28px;bottom:28px;z-index:15;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#1a120b;font-size:29px;box-shadow:0 5px 25px #0008;border:1px solid #f0d9a8}
+.section{padding:100px 7%}
+.section-kicker{text-align:center;color:var(--gold);font-size:10px;letter-spacing:4px;text-transform:uppercase;margin-bottom:17px}
+.section-title{text-align:center;font:clamp(34px,4vw,54px) 'Playfair Display',serif;font-weight:400;color:var(--cream);margin-bottom:18px}
+.section-intro{text-align:center;max-width:660px;margin:0 auto 48px;color:#bdb0a0;font-size:14px;line-height:1.9}
+.about{background:#1b140e;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-art{min-height:430px;border:1px solid #9a7846;padding:12px;position:relative}
+.about-art img{width:100%;height:405px;object-fit:cover;display:block;filter:sepia(.16)}
+.about-copy .section-kicker,.about-copy .section-title{text-align:left}
+.about-copy p{color:#c9bca9;line-height:2;font-size:14px;margin:22px 0 28px}
+.services{background:#100d09}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#5c472d;border:1px solid #5c472d}
+.service-card{background:#17110b;padding:34px 23px;min-height:185px;transition:.25s}
+.service-card:hover{background:#2a1d12}
+.service-icon{font:28px 'Playfair Display',serif;color:var(--gold);margin-bottom:18px}
+.service-card h3{font:20px 'Playfair Display',serif;color:#f4e8d7;margin-bottom:11px}
+.service-card p{font-size:12px;line-height:1.8;color:#b9aa96}
+.bridal{background:linear-gradient(90deg,#20140e,#3a2018);display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.bridal-image img{width:100%;max-height:650px;object-fit:contain;border:1px solid #927347;padding:8px}
+.bridal-copy .section-kicker,.bridal-copy .section-title{text-align:left}
+.price{font:50px 'Playfair Display',serif;color:var(--gold-light);margin:18px 0}
+.bridal-copy p{color:#d1c3b0;line-height:1.9;margin-bottom:25px}
+.gallery{background:#17110b}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery-grid img{width:100%;height:450px;object-fit:cover;border:1px solid #8b6d43;padding:6px;background:#21170f}
+.contact{background:#0e0b08}
+.contact-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;max-width:1050px;margin:auto}
+.contact-info{border:1px solid #765b36;padding:35px}
+.contact-info h3{font:27px 'Playfair Display',serif;color:var(--gold-light);margin-bottom:25px}
+.contact-info p{font-size:13px;line-height:2;color:#cbbda9;margin:14px 0}
+.contact-info strong{color:#f4e8d7}
+form{border:1px solid #765b36;padding:35px;display:grid;gap:13px}
+label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-light)}
+input,select,textarea{width:100%;background:#1a140e;border:1px solid #655034;padding:14px;color:#fff;font:13px 'DM Sans',sans-serif}
+input:focus,select:focus,textarea:focus{outline:1px solid var(--gold)}
+form .btn{width:100%}
+.form-note{font-size:11px;color:#b7a890;line-height:1.6}
+footer{padding:35px 6%;border-top:1px solid #4b3924;background:#0b0907;text-align:center;color:#a99a85;font-size:11px;line-height:2}
+footer strong{font:20px 'Playfair Display',serif;color:var(--gold-light);letter-spacing:2px}
+@media(max-width:900px){.header{padding:0 4%}.brand{min-width:0}.nav{gap:18px}.nav-right{display:none}.hero-content{width:65%}.service-grid{grid-template-columns:repeat(2,1fr)}.section{padding:75px 6%}}
+@media(max-width:650px){.header{height:75px}.brand-symbol{font-size:30px}.brand-name{font-size:13px}.brand-sub{font-size:8px}.menu-btn{display:block}.nav{display:none;position:absolute;top:74px;left:0;right:0;background:#130e09;padding:25px 7%;border-bottom:1px solid #725a38;flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav .book-link{text-align:center}.hero{min-height:760px;align-items:flex-end}.hero-bg{background-image:linear-gradient(0deg,rgba(14,10,6,.98) 0%,rgba(14,10,6,.88) 45%,rgba(14,10,6,.25) 100%),url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1100&q=85');background-position:58% center}.hero-content{width:100%;padding:70px 7% 75px}.hero h1{font-size:54px}.hero-copy{font-size:14px}.btn{padding:15px 17px;font-size:10px}.about,.bridal,.contact-wrap{grid-template-columns:1fr;gap:35px}.about-art{min-height:300px}.about-art img{height:290px}.about-copy .section-kicker,.about-copy .section-title,.bridal-copy .section-kicker,.bridal-copy .section-title{text-align:center}.about-copy{text-align:center}.service-grid{grid-template-columns:1fr 1fr}.service-card{padding:25px 15px;min-height:175px}.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:auto;max-height:650px;object-fit:contain}.bridal-copy{text-align:center}.bridal-image{order:2}.contact-info,form{padding:25px}.whatsapp{width:54px;height:54px;right:17px;bottom:17px}}
+@media(max-width:380px){.service-grid{grid-template-columns:1fr}.hero h1{font-size:46px}.actions{gap:10px}}
+</style>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#home">
+    <span class="brand-symbol">RA</span>
+    <span><span class="brand-name">RAJINI ALANKRUTHA</span><span class="brand-sub">LUXURY BEAUTY STUDIO</span></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav" id="nav">
+    <a href="#services">Services</a>
+    <a href="#bridal">Bridal</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a class="book-link" href="#contact">Book</a>
+  </nav>
+  <div class="nav-right">EN&nbsp; | &nbsp;TELUGU</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Discover the art of beauty</p>
+    <h1>Where Beauty<br>Becomes <span>Art.</span></h1>
+    <div class="rule"></div>
+    <p class="hero-copy">Tailored hair, makeup, and bridal beauty in a world of timeless elegance. Discover your signature look at Rajini Alankrutha Beauty Studio.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#contact">Book Appointment <span>→</span></a>
+      <a class="btn btn-outline" href="#services">Explore Services <span>→</span></a>
+    </div>
+    <p class="hero-note">KURMAWADA · JANGAON DISTRICT · TELANGANA</p>
+  </div>
+</section>
+
+<section class="about section" id="about">
+  <div class="about-art"><img src="images/poster-1.jpg" alt="Rajini Alankrutha Beauty Studio services poster"></div>
+  <div class="about-copy">
+    <p class="section-kicker">A little about us</p>
+    <h2 class="section-title">Beauty with a personal touch.</h2>
+    <p>Welcome to Rajini Alankrutha Beauty Studio. We offer hair styling, facials, beauty grooming and makeup services for your everyday moments and most memorable occasions. Our focus is thoughtful service and a look that feels like you.</p>
+    <a class="btn btn-outline" href="#contact">Visit Our Studio →</a>
+  </div>
+</section>
+
+<section class="services section" id="services">
+  <p class="section-kicker">The studio experience</p>
+  <h2 class="section-title">Our Signature Services</h2>
+  <p class="section-intro">From everyday beauty care to special-occasion styling, explore the services available at our studio.</p>
+  <div class="service-grid">
+    <article class="service-card"><div class="service-icon">✂</div><h3>Haircuts & Styling</h3><p>Haircuts and styling to suit your look.</p></article>
+    <article class="service-card"><div class="service-icon">✧</div><h3>All Facials</h3><p>Facial beauty and skincare services.</p></article>
+    <article class="service-card"><div class="service-icon">❋</div><h3>Hydra Facial</h3><p>A dedicated facial care experience.</p></article>
+    <article class="service-card"><div class="service-icon">◇</div><h3>Threading & Waxing</h3><p>Beauty grooming services.</p></article>
+    <article class="service-card"><div class="service-icon">✿</div><h3>Pedicure & Manicure</h3><p>Hand and foot care services.</p></article>
+    <article class="service-card"><div class="service-icon">✦</div><h3>Global Colouring</h3><p>Hair colouring services.</p></article>
+    <article class="service-card"><div class="service-icon">☼</div><h3>Hair Highlighting</h3><p>Highlights for a refreshed style.</p></article>
+    <article class="service-card"><div class="service-icon">♛</div><h3>Bridal Makeup</h3><p>Makeup looks for weddings and occasions.</p></article>
+  </div>
+</section>
+
+<section class="bridal section" id="bridal">
+  <div class="bridal-copy">
+    <p class="section-kicker">Your special day</p>
+    <h2 class="section-title">The 4K Makeup Combo</h2>
+    <div class="price">₹4,000</div>
+    <p>One special package featuring hairstyle, saree draping and makeup. Limited appointment slots may be available. Contact the studio to confirm your preferred date and availability.</p>
+    <a class="btn btn-gold" href="#contact">Enquire & Book →</a>
+  </div>
+  <div class="bridal-image"><img src="images/poster-2.jpg" alt="4K makeup combo poster: hairstyle, saree draping and makeup"></div>
+</section>
+
+<section class="gallery section" id="gallery">
+  <p class="section-kicker">A glimpse of our work</p>
+  <h2 class="section-title">Beauty & Makeup Gallery</h2>
+  <p class="section-intro">Explore the promotional looks and services featured by Rajini Alankrutha Beauty Studio.</p>
+  <div class="gallery-grid">
+    <img src="images/poster-1.jpg" alt="Beauty studio services">
+    <img src="images/poster-2.jpg" alt="Bridal makeup combo">
+    <img src="images/poster-3.jpg" alt="Makeup looks collection">
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <p class="section-kicker">We would love to hear from you</p>
+  <h2 class="section-title">Book Your Appointment</h2>
+  <p class="section-intro">Contact the studio to ask about services and appointment availability.</p>
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <h3>Visit the Studio</h3>
+      <p><strong>Phone</strong><br><a href="tel:+918919751672">+91 89197 51672</a></p>
+      <p><strong>Location</strong><br>Kurmawada, Jangaon District, Telangana</p>
+      <p><strong>Appointments</strong><br>Call or send an enquiry on WhatsApp.</p>
+      <a class="btn btn-gold" href="https://wa.me/918919751672" target="_blank" rel="noopener">WhatsApp Us →</a>
+    </div>
+    <form id="bookingForm">
+      <label for="name">Your name</label><input id="name" required placeholder="Enter your name">
+      <label for="phone">Phone number</label><input id="phone" type="tel" required placeholder="Enter your phone number">
+      <label for="service">Choose a service</label>
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option>Haircuts & Styling</option><option>All Facials</option><option>Hydra Facial</option>
+        <option>Threading & Waxing</option><option>Pedicure & Manicure</option>
+        <option>Global Colouring</option><option>Hair Highlighting</option>
+        <option>Bridal Makeup</option><option>4K Makeup Combo</option>
+      </select>
+      <label for="message">Message (optional)</label><textarea id="message" rows="3" placeholder="Preferred date or details"></textarea>
+      <button class="btn btn-gold" type="submit">Send Booking Enquiry →</button>
+      <p class="form-note" id="formNote">Your details will be placed into a WhatsApp message. Review it and press Send in WhatsApp.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>RAJINI ALANKRUTHA</strong><br>
+  LUXURY BEAUTY STUDIO<br>
+  Kurmawada, Jangaon District, Telangana · +91 89197 51672<br>
+  © <span id="year"></span> Rajini Alankrutha Beauty Studio. All rights reserved.
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918919751672" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◉</a>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const nav = document.getElementById('nav');
+
+menuBtn.addEventListener('click', () => {
+  const opened = nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', opened);
+});
+
+nav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.getElementById('bookingForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const message = document.getElementById('message').value.trim();
+
+  const bookingText = [
+    'Hello Rajini Alankrutha Beauty Studio!',
+    'Name: ' + name,
+    'Phone: ' + phone,
+    'Service: ' + service,
+    'Message: ' + (message || 'No additional message')
+  ].join('\\n');
+
+  const whatsappLink = 'https://wa.me/918919751672?text=' + encodeURIComponent(bookingText);
+  window.open(whatsappLink, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
